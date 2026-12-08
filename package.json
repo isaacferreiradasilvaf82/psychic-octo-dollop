@@ -1,0 +1,14 @@
+
+{
+  "name": "roblox-2008",
+  "version": "1.0.0",
+  "description": "Roblox 2008 multiplayer with EX Executor",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  }
+}
